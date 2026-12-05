@@ -1,0 +1,33 @@
+# AI Trade Mentor
+
+> AI Trade Mentor is an AI trading psychology coach app for iPhone and Android. It helps stock, crypto, forex and futures traders stop FOMO trades, revenge trading and panic exits, journal their emotions and practise risk-free in a simulator with a $10,000 virtual balance.
+
+- App Store (iPhone): https://apps.apple.com/app/id6759502708
+- Google Play (Android): https://play.google.com/store/apps/details?id=app.rork.trademarkor_stock_and_crypto_trading_assistant
+- Website: https://ai-trade-mentor-landing.vercel.app/
+
+## What it does
+- Adaptive AI trading mentor that learns how you trade
+- AI Twin that mirrors your behaviour to reveal hidden mistakes
+- Real-time detection of emotional biases (FOMO, revenge trading, loss aversion)
+- FOMO Fighter discipline challenges and Loss Aversion Lab
+- Neuro-feedback and polyvagal breathing exercises to stay calm
+- Trading simulator with live crypto and stock prices and a $10,000 virtual balance
+- Emotion trading journal, position size and risk calculators
+
+## Who it is for
+Beginner and experienced retail traders who lose money to emotional decisions rather than strategy, and anyone looking for a trading psychology app, a trading discipline coach or a trading journal with emotion tracking.
+
+## Pricing
+Free to download. Optional Pro and Premium subscriptions, monthly or yearly; yearly plans include a 7-day free trial for new subscribers.
+
+## Languages
+English, German, French, Spanish, Portuguese, Italian, Dutch, Polish, Turkish, Japanese, Korean, Indonesian, Vietnamese, Hindi, Arabic, Chinese (Traditional) store listings.
+
+## Important
+AI Trade Mentor is an educational tool. It does not connect to a broker, does not trade real money and does not give financial advice.
+
+## Pages
+- [Home](https://ai-trade-mentor-landing.vercel.app/): features, FAQ and download links
+- [Privacy policy](https://ai-trade-mentor-landing.vercel.app/privacy.html)
+- [Terms](https://ai-trade-mentor-landing.vercel.app/terms.html)
