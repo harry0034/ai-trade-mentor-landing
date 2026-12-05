@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revenge Trading: Why It Happens &amp; How to Stop It</title>
+<meta name="description" content="Revenge trading is taking bigger or faster trades to win back a loss. Learn the warning signs, why it happens, and a simple circuit-breaker plan to stop it.">
+<link rel="canonical" href="https://ai-trade-mentor-landing.vercel.app/blog/revenge-trading/">
+<link rel="icon" href="/favicon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Revenge Trading: Why It Happens &amp; How to Stop It">
+<meta property="og:description" content="Revenge trading is taking bigger or faster trades to win back a loss. Learn the warning signs, why it happens, and a simple circuit-breaker plan to stop it.">
+<meta property="og:url" content="https://ai-trade-mentor-landing.vercel.app/blog/revenge-trading/">
+<meta property="og:image" content="https://ai-trade-mentor-landing.vercel.app/favicon.png">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#06061a;color:#fff;font-family:'Outfit',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+a{color:#c084fc}
+.wrap{max-width:760px;margin:0 auto;padding:0 1.25rem}
+nav{position:sticky;top:0;background:rgba(6,6,26,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:62px}
+.brand{font-weight:700;letter-spacing:.12em;font-size:.85rem;text-decoration:none;color:#fff}
+.brand span{background:linear-gradient(90deg,#ff2d9b,#c026d3,#7c3aed,#06b6d4);-webkit-background-clip:text;color:transparent}
+.navcta{background:linear-gradient(90deg,#ec4899,#7c3aed);color:#fff;text-decoration:none;padding:.55rem 1.1rem;border-radius:999px;font-weight:600;font-size:.9rem}
+header.hero{padding:3.2rem 0 1.6rem}
+.crumbs{font-size:.85rem;color:rgba(255,255,255,.55);margin-bottom:1rem}
+.crumbs a{color:rgba(255,255,255,.7);text-decoration:none}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2rem,6vw,3rem);line-height:1.15;margin-bottom:1rem}
+.lede{font-size:1.2rem;color:rgba(255,255,255,.8)}
+.meta{margin-top:1rem;font-size:.85rem;color:rgba(255,255,255,.5)}
+article h2{font-family:'Playfair Display',Georgia,serif;font-size:1.65rem;margin:2.4rem 0 .8rem;line-height:1.25}
+article h3{font-size:1.15rem;margin:1.6rem 0 .5rem}
+article p{margin:.9rem 0;color:rgba(255,255,255,.82);font-size:1.06rem}
+article ul,article ol{margin:.9rem 0 .9rem 1.3rem;color:rgba(255,255,255,.82);font-size:1.06rem}
+article li{margin:.4rem 0}
+article strong{color:#fff}
+.tldr{background:rgba(124,58,237,.12);border:1px solid rgba(124,58,237,.35);border-radius:18px;padding:1.2rem 1.4rem;margin:1.6rem 0}
+.tldr b{display:block;margin-bottom:.4rem;color:#facc15;letter-spacing:.05em;font-size:.85rem}
+.tldr ul{margin:0 0 0 1.1rem}
+.cta{background:linear-gradient(135deg,rgba(236,72,153,.18),rgba(124,58,237,.18));border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:1.6rem;margin:2.6rem 0;text-align:center}
+.cta h2{margin:0 0 .5rem;font-size:1.5rem}
+.cta p{margin:.3rem 0 1.1rem}
+.btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.btns a{display:inline-block;padding:.85rem 1.4rem;border-radius:14px;text-decoration:none;font-weight:700;color:#0a0f2c;background:#facc15}
+.btns a.alt{background:#fff}
+.faq details{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:1rem 1.2rem;margin:.7rem 0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{margin:.6rem 0 0}
+.related{margin:2.4rem 0 3rem}
+.related a{display:block;padding:.9rem 1.1rem;border:1px solid rgba(255,255,255,.1);border-radius:14px;margin:.6rem 0;text-decoration:none;color:#fff;background:rgba(255,255,255,.03)}
+.disclaimer{font-size:.85rem;color:rgba(255,255,255,.45);border-top:1px solid rgba(255,255,255,.08);padding:1.4rem 0 3rem}
+.cards a{display:block;padding:1.3rem 1.4rem;border:1px solid rgba(255,255,255,.1);border-radius:18px;margin:1rem 0;text-decoration:none;color:#fff;background:rgba(255,255,255,.03)}
+.cards h2{font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;margin-bottom:.3rem}
+.cards p{color:rgba(255,255,255,.7)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Revenge trading: why it happens and how to stop it", "description": "Revenge trading is taking bigger or faster trades to win back a loss. Learn the warning signs, why it happens, and a simple circuit-breaker plan to stop it.", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "mainEntityOfPage": "https://ai-trade-mentor-landing.vercel.app/blog/revenge-trading/", "image": "https://ai-trade-mentor-landing.vercel.app/favicon.png", "author": {"@type": "Organization", "name": "AI Trade Mentor", "url": "https://ai-trade-mentor-landing.vercel.app/"}, "publisher": {"@type": "Organization", "name": "AI Trade Mentor", "logo": {"@type": "ImageObject", "url": "https://ai-trade-mentor-landing.vercel.app/favicon.png"}}, "about": ["Revenge trading", "Trading psychology", "Risk management"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is revenge trading?", "acceptedAnswer": {"@type": "Answer", "text": "Revenge trading is opening new, often larger or riskier trades to quickly win back money you just lost. It is driven by frustration rather than by your trading plan."}}, {"@type": "Question", "name": "How do I stop revenge trading?", "acceptedAnswer": {"@type": "Answer", "text": "Set a hard daily loss limit, take a 30-minute break after two losses in a row, never increase position size after a loss, re-read your plan before the next trade, and journal how you felt after each loss."}}, {"@type": "Question", "name": "Why do I overtrade after a loss?", "acceptedAnswer": {"@type": "Answer", "text": "Losses feel more painful than equal gains feel good, so after a loss there is a strong urge to get back to even quickly. That urge lowers your standards and leads to more, worse trades."}}, {"@type": "Question", "name": "Can an app help with revenge trading?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. AI Trade Mentor for iPhone and Android flags revenge-trading patterns, prompts you to pause, includes calming exercises and an emotion journal, and lets you practise rules in a risk-free simulator."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ai-trade-mentor-landing.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://ai-trade-mentor-landing.vercel.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Revenge trading: why it happens and how to stop it", "item": "https://ai-trade-mentor-landing.vercel.app/blog/revenge-trading/"}]}]}</script>
+</head>
+<body>
+<nav><div class="wrap"><a class="brand" href="/"><span>AI</span> TRADE MENTOR</a><a class="navcta" href="/#available-now">Get the app</a></div></nav>
+<div class="wrap"><header class="hero"><div class="crumbs"><a href="/">Home</a> › <a href="/blog/">Blog</a></div>
+<h1>Revenge trading: why it happens and how to stop it</h1><p class="lede">One loss turns into three. The position sizes get bigger, the setups get worse, and by lunch the day is ruined. That is revenge trading.</p><p class="meta">AI Trade Mentor team · 5 December 2026 · 6 min read</p></header>
+<article>
+<div class="tldr"><b>QUICK ANSWER</b><ul><li>Revenge trading is trading to win back a loss rather than because your plan gave a signal.</li><li>Warning signs: bigger size after a loss, faster entries, skipping your checklist, feeling angry or 'owed'.</li><li>Use a hard daily loss limit and a 'two losses, then a 30-minute break' rule.</li><li>Never increase size to recover a loss.</li><li>Review revenge trades separately to see their true cost.</li></ul></div>
+
+<h2>What is revenge trading?</h2>
+<p><strong>Revenge trading</strong> is taking a new trade, often larger or riskier than usual, with the goal of quickly winning back money you just lost. The trade is driven by frustration, not by your strategy. It feels like you are fighting back against the market, but the market does not know or care that you lost.</p>
+
+<h2>Why it happens</h2>
+<p>A loss hurts more than an equal gain feels good, so after a losing trade there is a strong urge to "get back to even" quickly. That urge pushes you to lower your standards: you take setups you would normally skip, you size up to recover faster, and you stop following your checklist. One bad trade becomes a chain of bad trades.</p>
+
+<h2>Warning signs you are revenge trading</h2>
+<ul>
+<li>You increase position size straight after a loss.</li>
+<li>You enter faster than usual and skip your pre-trade checks.</li>
+<li>You trade a market or time frame you do not normally trade.</li>
+<li>You feel angry, embarrassed or that the market "owes" you.</li>
+<li>Your main goal for the next trade is to win back a specific amount.</li>
+</ul>
+
+<h2>A circuit-breaker plan to stop revenge trading</h2>
+<h3>1. Set a hard daily loss limit</h3>
+<p>Decide in advance the maximum you can lose in one day, for example a fixed percentage of your account. When you hit it, you are done for the day. No exceptions, no "one more trade".</p>
+
+<h3>2. Two losses in a row = 30-minute break</h3>
+<p>After two consecutive losses, step away from the screen for at least 30 minutes. Walk, drink water, breathe slowly. The goal is to let the emotional spike fade before you make another decision.</p>
+
+<h3>3. Size never goes up after a loss</h3>
+<p>Make it a written rule: position size after a loss stays the same or goes down. Never up. Most blown accounts involve a size increase made to recover a loss.</p>
+
+<h3>4. Re-read your plan before the next trade</h3>
+<p>Before re-entering after a loss, read your setup list and checklist out loud. If the next trade does not match it exactly, skip it.</p>
+
+<h3>5. Journal the feeling, not just the numbers</h3>
+<p>Write down how you felt after each loss and what you did next. Patterns appear quickly, for example "after a loss before 10am I always overtrade".</p>
+
+<h2>How AI Trade Mentor helps</h2>
+<p><a href="/">AI Trade Mentor</a> watches for revenge-trading patterns, such as sizing up after a loss or re-entering too fast, and prompts you to pause. Its breathing and neuro-feedback exercises help you calm down between trades, and the emotion journal shows you exactly when revenge trading happens for you. You can practise the circuit-breaker rules in the simulator without risking real money.</p>
+
+<div class="cta"><h2>Break the loss-chasing cycle</h2><p>AI Trade Mentor spots revenge-trading patterns and prompts you to pause. Free on iPhone and Android.</p>
+<div class="btns"><a href="https://apps.apple.com/app/id6759502708?pt=128578447&amp;ct=blog&amp;mt=8">Download on the App Store</a><a class="alt" href="https://play.google.com/store/apps/details?id=app.rork.trademarkor_stock_and_crypto_trading_assistant&amp;referrer=utm_source%3Dblog%26utm_medium%3Darticle">Get it on Google Play</a></div></div>
+<h2>Frequently asked questions</h2>
+<div class="faq"><details><summary>What is revenge trading?</summary><p>Revenge trading is opening new, often larger or riskier trades to quickly win back money you just lost. It is driven by frustration rather than by your trading plan.</p></details><details><summary>How do I stop revenge trading?</summary><p>Set a hard daily loss limit, take a 30-minute break after two losses in a row, never increase position size after a loss, re-read your plan before the next trade, and journal how you felt after each loss.</p></details><details><summary>Why do I overtrade after a loss?</summary><p>Losses feel more painful than equal gains feel good, so after a loss there is a strong urge to get back to even quickly. That urge lowers your standards and leads to more, worse trades.</p></details><details><summary>Can an app help with revenge trading?</summary><p>Yes. AI Trade Mentor for iPhone and Android flags revenge-trading patterns, prompts you to pause, includes calming exercises and an emotion journal, and lets you practise rules in a risk-free simulator.</p></details></div>
+</article>
+<div class="related"><h3>Keep reading</h3><a href="/blog/how-to-stop-fomo-trading/">How to stop FOMO trading: 7 rules that actually work</a><a href="/blog/loss-aversion-in-trading/">Loss aversion in trading: why you hold losers and cut winners</a><a href="/blog/pre-trade-checklist/">Pre-trade checklist: 10 questions to ask before every trade</a><a href="/blog/trading-journal-emotions/">How to keep a trading journal for your emotions (with template)</a></div>
+</div><div class="wrap disclaimer">AI Trade Mentor is an educational tool. Nothing on this page is financial advice, and trading involves risk of loss.
+&nbsp;·&nbsp; <a href="/blog/">Blog</a> &nbsp;·&nbsp; <a href="/">Home</a> &nbsp;·&nbsp; <a href="/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="/terms.html">Terms</a></div>
+</body></html>

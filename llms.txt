@@ -31,3 +31,11 @@ AI Trade Mentor is an educational tool. It does not connect to a broker, does no
 - [Home](https://ai-trade-mentor-landing.vercel.app/): features, FAQ and download links
 - [Privacy policy](https://ai-trade-mentor-landing.vercel.app/privacy.html)
 - [Terms](https://ai-trade-mentor-landing.vercel.app/terms.html)
+
+## Guides
+- [Trading psychology blog](https://ai-trade-mentor-landing.vercel.app/blog/)
+- [How to stop FOMO trading: 7 rules that actually work](https://ai-trade-mentor-landing.vercel.app/blog/how-to-stop-fomo-trading/): FOMO trading means buying because a price is already moving, not because your setup appeared. Here are 7 practical rules to stop chasing trades, with examples.
+- [Revenge trading: why it happens and how to stop it](https://ai-trade-mentor-landing.vercel.app/blog/revenge-trading/): Revenge trading is taking bigger or faster trades to win back a loss. Learn the warning signs, why it happens, and a simple circuit-breaker plan to stop it.
+- [Loss aversion in trading: why you hold losers and cut winners](https://ai-trade-mentor-landing.vercel.app/blog/loss-aversion-in-trading/): Loss aversion makes losses feel worse than equal gains feel good. Learn how it makes traders hold losing trades too long and close winners too early, and how to fix it.
+- [Pre-trade checklist: 10 questions to ask before every trade](https://ai-trade-mentor-landing.vercel.app/blog/pre-trade-checklist/): A simple 10-question pre-trade checklist covering setup, risk, emotions and exit plan. Use it to cut impulsive trades and trade your plan consistently.
+- [How to keep a trading journal for your emotions (with template)](https://ai-trade-mentor-landing.vercel.app/blog/trading-journal-emotions/): A trading journal that tracks emotions shows you which feelings come before your worst trades. Here is what to record, a free template and how to review it.

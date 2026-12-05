@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loss Aversion in Trading: Why You Hold Losers Too Long</title>
+<meta name="description" content="Loss aversion makes losses feel worse than equal gains feel good. See how it makes traders hold losers too long and cut winners early, and how to fix it.">
+<link rel="canonical" href="https://ai-trade-mentor-landing.vercel.app/blog/loss-aversion-in-trading/">
+<link rel="icon" href="/favicon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Loss Aversion in Trading: Why You Hold Losers Too Long">
+<meta property="og:description" content="Loss aversion makes losses feel worse than equal gains feel good. See how it makes traders hold losers too long and cut winners early, and how to fix it.">
+<meta property="og:url" content="https://ai-trade-mentor-landing.vercel.app/blog/loss-aversion-in-trading/">
+<meta property="og:image" content="https://ai-trade-mentor-landing.vercel.app/favicon.png">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#06061a;color:#fff;font-family:'Outfit',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+a{color:#c084fc}
+.wrap{max-width:760px;margin:0 auto;padding:0 1.25rem}
+nav{position:sticky;top:0;background:rgba(6,6,26,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:62px}
+.brand{font-weight:700;letter-spacing:.12em;font-size:.85rem;text-decoration:none;color:#fff}
+.brand span{background:linear-gradient(90deg,#ff2d9b,#c026d3,#7c3aed,#06b6d4);-webkit-background-clip:text;color:transparent}
+.navcta{background:linear-gradient(90deg,#ec4899,#7c3aed);color:#fff;text-decoration:none;padding:.55rem 1.1rem;border-radius:999px;font-weight:600;font-size:.9rem}
+header.hero{padding:3.2rem 0 1.6rem}
+.crumbs{font-size:.85rem;color:rgba(255,255,255,.55);margin-bottom:1rem}
+.crumbs a{color:rgba(255,255,255,.7);text-decoration:none}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2rem,6vw,3rem);line-height:1.15;margin-bottom:1rem}
+.lede{font-size:1.2rem;color:rgba(255,255,255,.8)}
+.meta{margin-top:1rem;font-size:.85rem;color:rgba(255,255,255,.5)}
+article h2{font-family:'Playfair Display',Georgia,serif;font-size:1.65rem;margin:2.4rem 0 .8rem;line-height:1.25}
+article h3{font-size:1.15rem;margin:1.6rem 0 .5rem}
+article p{margin:.9rem 0;color:rgba(255,255,255,.82);font-size:1.06rem}
+article ul,article ol{margin:.9rem 0 .9rem 1.3rem;color:rgba(255,255,255,.82);font-size:1.06rem}
+article li{margin:.4rem 0}
+article strong{color:#fff}
+.tldr{background:rgba(124,58,237,.12);border:1px solid rgba(124,58,237,.35);border-radius:18px;padding:1.2rem 1.4rem;margin:1.6rem 0}
+.tldr b{display:block;margin-bottom:.4rem;color:#facc15;letter-spacing:.05em;font-size:.85rem}
+.tldr ul{margin:0 0 0 1.1rem}
+.cta{background:linear-gradient(135deg,rgba(236,72,153,.18),rgba(124,58,237,.18));border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:1.6rem;margin:2.6rem 0;text-align:center}
+.cta h2{margin:0 0 .5rem;font-size:1.5rem}
+.cta p{margin:.3rem 0 1.1rem}
+.btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.btns a{display:inline-block;padding:.85rem 1.4rem;border-radius:14px;text-decoration:none;font-weight:700;color:#0a0f2c;background:#facc15}
+.btns a.alt{background:#fff}
+.faq details{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:1rem 1.2rem;margin:.7rem 0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{margin:.6rem 0 0}
+.related{margin:2.4rem 0 3rem}
+.related a{display:block;padding:.9rem 1.1rem;border:1px solid rgba(255,255,255,.1);border-radius:14px;margin:.6rem 0;text-decoration:none;color:#fff;background:rgba(255,255,255,.03)}
+.disclaimer{font-size:.85rem;color:rgba(255,255,255,.45);border-top:1px solid rgba(255,255,255,.08);padding:1.4rem 0 3rem}
+.cards a{display:block;padding:1.3rem 1.4rem;border:1px solid rgba(255,255,255,.1);border-radius:18px;margin:1rem 0;text-decoration:none;color:#fff;background:rgba(255,255,255,.03)}
+.cards h2{font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;margin-bottom:.3rem}
+.cards p{color:rgba(255,255,255,.7)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Loss aversion in trading: why you hold losers and cut winners", "description": "Loss aversion makes losses feel worse than equal gains feel good. See how it makes traders hold losers too long and cut winners early, and how to fix it.", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "mainEntityOfPage": "https://ai-trade-mentor-landing.vercel.app/blog/loss-aversion-in-trading/", "image": "https://ai-trade-mentor-landing.vercel.app/favicon.png", "author": {"@type": "Organization", "name": "AI Trade Mentor", "url": "https://ai-trade-mentor-landing.vercel.app/"}, "publisher": {"@type": "Organization", "name": "AI Trade Mentor", "logo": {"@type": "ImageObject", "url": "https://ai-trade-mentor-landing.vercel.app/favicon.png"}}, "about": ["Loss aversion", "Disposition effect", "Trading psychology"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is loss aversion in trading?", "acceptedAnswer": {"@type": "Answer", "text": "Loss aversion is the tendency to feel losses more strongly than equal gains. In trading it leads people to hold losing trades too long and close winning trades too early."}}, {"@type": "Question", "name": "What is the disposition effect?", "acceptedAnswer": {"@type": "Answer", "text": "The disposition effect is the tendency to sell assets that have gained value too early and keep assets that have lost value too long. It is a common result of loss aversion."}}, {"@type": "Question", "name": "How do I stop holding losing trades?", "acceptedAnswer": {"@type": "Answer", "text": "Set your stop-loss before entering, place a real stop order, never move it further away, size positions so the loss is acceptable, and measure trades in R (risk units) instead of money."}}, {"@type": "Question", "name": "Is there an app that trains loss aversion?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. AI Trade Mentor for iPhone and Android has a Loss Aversion Lab, an AI coach that flags holding losers and cutting winners, and risk tools for position sizing."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ai-trade-mentor-landing.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://ai-trade-mentor-landing.vercel.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "Loss aversion in trading: why you hold losers and cut winners", "item": "https://ai-trade-mentor-landing.vercel.app/blog/loss-aversion-in-trading/"}]}]}</script>
+</head>
+<body>
+<nav><div class="wrap"><a class="brand" href="/"><span>AI</span> TRADE MENTOR</a><a class="navcta" href="/#available-now">Get the app</a></div></nav>
+<div class="wrap"><header class="hero"><div class="crumbs"><a href="/">Home</a> › <a href="/blog/">Blog</a></div>
+<h1>Loss aversion in trading: why you hold losers and cut winners</h1><p class="lede">You close a winning trade early 'to lock it in', then sit in a losing trade hoping it comes back. Loss aversion explains both.</p><p class="meta">AI Trade Mentor team · 5 December 2026 · 6 min read</p></header>
+<article>
+<div class="tldr"><b>QUICK ANSWER</b><ul><li>Loss aversion: a loss feels roughly twice as painful as an equal gain feels good (Kahneman and Tversky's prospect theory).</li><li>In trading it shows up as holding losers too long and cutting winners too early, known as the disposition effect.</li><li>Fix it with stops and targets set before entry, and by judging trades in R (risk units), not money.</li><li>Pre-commit to your exit plan and let orders, not feelings, close trades.</li></ul></div>
+
+<h2>What is loss aversion?</h2>
+<p><strong>Loss aversion</strong> is the tendency to feel the pain of a loss more strongly than the pleasure of an equal gain. In their research on prospect theory, psychologists Daniel Kahneman and Amos Tversky found that losses tend to weigh roughly twice as heavily as gains. Losing £100 feels worse than winning £100 feels good.</p>
+
+<h2>How loss aversion hurts traders</h2>
+<p>In trading, loss aversion produces a pattern known as the <strong>disposition effect</strong>: selling winners too early and holding losers too long.</p>
+<ul>
+<li><strong>Cutting winners early:</strong> a profit feels fragile, so you close it quickly to avoid the pain of watching it disappear.</li>
+<li><strong>Holding losers:</strong> closing a losing trade makes the loss "real", so you hold and hope it comes back. Sometimes you move your stop further away.</li>
+</ul>
+<p>The result is small wins and large losses, which can make a strategy with a decent win rate lose money overall.</p>
+
+<h2>How to beat loss aversion</h2>
+<h3>1. Set your stop and target before you enter</h3>
+<p>Decide exactly where you will exit for a loss and for a profit while you are calm, before the trade is live. Then place real orders so the decision does not depend on how you feel later.</p>
+
+<h3>2. Never move a stop further away</h3>
+<p>You may move a stop to reduce risk, never to increase it. Write this rule down and treat breaking it as a serious mistake in your journal.</p>
+
+<h3>3. Think in R, not in money</h3>
+<p>Measure each trade in R, where 1R is the amount you risked. A loss of 1R is a normal, planned outcome. Thinking in R makes losses feel less personal and makes it easier to let winners reach 2R or 3R.</p>
+
+<h3>4. Pre-accept the loss</h3>
+<p>Before entering, say to yourself: "I accept losing this amount if I am wrong." If you cannot accept it, the position is too big.</p>
+
+<h3>5. Review your average win vs average loss</h3>
+<p>Every few weeks, compare your average winning trade with your average losing trade. If losses are bigger, loss aversion is probably costing you money.</p>
+
+<h2>How AI Trade Mentor helps</h2>
+<p><a href="/">AI Trade Mentor</a> includes a <strong>Loss Aversion Lab</strong> with exercises that train you to take planned losses calmly and let winners run. The AI coach points out when you are cutting winners early or holding losers, and the risk tools help you size positions so that a loss is something you can accept before you enter.</p>
+
+<div class="cta"><h2>Take losses like a professional</h2><p>Train loss acceptance in AI Trade Mentor's Loss Aversion Lab. Free on iPhone and Android.</p>
+<div class="btns"><a href="https://apps.apple.com/app/id6759502708?pt=128578447&amp;ct=blog&amp;mt=8">Download on the App Store</a><a class="alt" href="https://play.google.com/store/apps/details?id=app.rork.trademarkor_stock_and_crypto_trading_assistant&amp;referrer=utm_source%3Dblog%26utm_medium%3Darticle">Get it on Google Play</a></div></div>
+<h2>Frequently asked questions</h2>
+<div class="faq"><details><summary>What is loss aversion in trading?</summary><p>Loss aversion is the tendency to feel losses more strongly than equal gains. In trading it leads people to hold losing trades too long and close winning trades too early.</p></details><details><summary>What is the disposition effect?</summary><p>The disposition effect is the tendency to sell assets that have gained value too early and keep assets that have lost value too long. It is a common result of loss aversion.</p></details><details><summary>How do I stop holding losing trades?</summary><p>Set your stop-loss before entering, place a real stop order, never move it further away, size positions so the loss is acceptable, and measure trades in R (risk units) instead of money.</p></details><details><summary>Is there an app that trains loss aversion?</summary><p>Yes. AI Trade Mentor for iPhone and Android has a Loss Aversion Lab, an AI coach that flags holding losers and cutting winners, and risk tools for position sizing.</p></details></div>
+</article>
+<div class="related"><h3>Keep reading</h3><a href="/blog/how-to-stop-fomo-trading/">How to stop FOMO trading: 7 rules that actually work</a><a href="/blog/revenge-trading/">Revenge trading: why it happens and how to stop it</a><a href="/blog/pre-trade-checklist/">Pre-trade checklist: 10 questions to ask before every trade</a><a href="/blog/trading-journal-emotions/">How to keep a trading journal for your emotions (with template)</a></div>
+</div><div class="wrap disclaimer">AI Trade Mentor is an educational tool. Nothing on this page is financial advice, and trading involves risk of loss.
+&nbsp;·&nbsp; <a href="/blog/">Blog</a> &nbsp;·&nbsp; <a href="/">Home</a> &nbsp;·&nbsp; <a href="/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="/terms.html">Terms</a></div>
+</body></html>
